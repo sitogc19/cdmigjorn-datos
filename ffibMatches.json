@@ -363,6 +363,128 @@
     "schedule": {
       "date": "2026-11-28",
       "time": "16:30"
+    },
+    "actaId": "765098",
+    "report": {
+      "fixture": {
+        "home": "CD MIGJORN",
+        "away": "CONSTANCIA",
+        "competition": "tercera"
+      },
+      "actaId": "765098",
+      "score": [
+        1,
+        2
+      ],
+      "events": [
+        {
+          "minute": 8,
+          "player": "TONI POU BOTELLES",
+          "type": "goal",
+          "team": "away",
+          "score": "0-1"
+        },
+        {
+          "minute": 20,
+          "player": "JOAN GAYA CASTILLO",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 33,
+          "player": "MARCO CANO PAZ",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 44,
+          "player": "IGNACIO PEREZ MARTIN",
+          "type": "goal",
+          "team": "home",
+          "score": "1-1"
+        },
+        {
+          "minute": 46,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "MACODE SAMB",
+          "playerOut": "MARCO CANO PAZ"
+        },
+        {
+          "minute": 47,
+          "player": "TONI POU BOTELLES",
+          "type": "goal",
+          "team": "away",
+          "score": "1-2"
+        },
+        {
+          "minute": 57,
+          "player": "RAUL SEGOVIA MUÑOZ",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 64,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "MIQUEL LLOMPART SASTRE",
+          "playerOut": "CRISTIAN TELLO RIBAS"
+        },
+        {
+          "minute": 64,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "TONI RAMIS VILA",
+          "playerOut": "IKER SAMPEDRO VEGA"
+        },
+        {
+          "minute": 66,
+          "player": "MIQUEL LLOMPART SASTRE",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 73,
+          "player": "LLORENÇ OLIVES PETRUS",
+          "type": "red_card",
+          "team": "home"
+        },
+        {
+          "minute": 74,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "DUVAN FELIPE LASSO VIAFARA",
+          "playerOut": "MARC URBINA RUBIO"
+        },
+        {
+          "minute": 74,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "ABDOUL KARIM SIDIBE",
+          "playerOut": "MARC SINTES PONS"
+        },
+        {
+          "minute": 74,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "LUIS DAVID MARTINEZ RUBIA",
+          "playerOut": "RAUL SEGOVIA MUÑOZ"
+        },
+        {
+          "minute": 74,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "HECTOR RIUDAVETS OLMOS",
+          "playerOut": "IGNACIO PEREZ MARTIN"
+        },
+        {
+          "minute": 83,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "MIQUEL BERNADI LLABRES MORAGUES",
+          "playerOut": "GERARD GONZALEZ BONNIN"
+        }
+      ]
     }
   },
   "2026-032": {
