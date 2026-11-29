@@ -784,5 +784,178 @@
       "date": "2027-01-24",
       "time": "12:00"
     }
+  },
+  "2026-002": {
+    "schedule": {
+      "date": "2026-09-12",
+      "time": "16:00"
+    },
+    "actaId": "764998",
+    "report": {
+      "fixture": {
+        "home": "CD MIGJORN",
+        "away": "CD IBIZA ISLAS PITIUSAS",
+        "competition": "tercera"
+      },
+      "actaId": "764998",
+      "score": [
+        1,
+        3
+      ],
+      "events": [
+        {
+          "minute": 5,
+          "player": "FERNANDO CARRASCO VARGAS",
+          "type": "goal",
+          "team": "away",
+          "score": "0-1"
+        },
+        {
+          "minute": 23,
+          "player": "RAUL VILLALONGA PRIETO",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 25,
+          "player": "MARIO FERNANDEZ RODRIGUEZ",
+          "type": "penalty_goal",
+          "team": "away",
+          "score": "0-2"
+        },
+        {
+          "minute": 26,
+          "player": "GABRIEL MEDINA PIRIS",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 35,
+          "player": "RAUL SEGOVIA MUÑOZ",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 40,
+          "player": "ANTONIO JIMENEZ CARBONERO",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 44,
+          "player": "LLUC TORRES RIERA",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 45,
+          "player": "GUILLERMO CHRISTIAN CENTURION ELIZALDE",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 46,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "RAUL TRESGALLO BALBIN",
+          "playerOut": "LLUC TORRES RIERA"
+        },
+        {
+          "minute": 53,
+          "player": "CARLOS GILBERT HERRERA",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 58,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "LUIS DAVID MARTINEZ RUBIA",
+          "playerOut": "MARCO CANO PAZ"
+        },
+        {
+          "minute": 58,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "IGNACIO PEREZ MARTIN",
+          "playerOut": "ANTONIO JIMENEZ CARBONERO"
+        },
+        {
+          "minute": 58,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "ADRIAN MONTALBAN RIBAS",
+          "playerOut": "JUAN ALEJANDRO RAMON DIAZ"
+        },
+        {
+          "minute": 58,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "SANTIAGO MAROTO CHAOS",
+          "playerOut": "CARLOS GILBERT HERRERA"
+        },
+        {
+          "minute": 65,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "JOSE ANTONIO RAMÓN GUASCH",
+          "playerOut": "TONI RIERA SABORIDO"
+        },
+        {
+          "minute": 69,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "LLUC SANS VIDAL",
+          "playerOut": "JOAN COLL SOLA"
+        },
+        {
+          "minute": 69,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "MARC URBINA RUBIO",
+          "playerOut": "RAUL SEGOVIA MUÑOZ"
+        },
+        {
+          "minute": 75,
+          "player": "JOSE ANTONIO RAMÓN GUASCH",
+          "type": "goal",
+          "team": "away",
+          "score": "0-3"
+        },
+        {
+          "minute": 77,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "KENAI LOPEZ CAPACETE",
+          "playerOut": "FERNANDO CARRASCO VARGAS"
+        },
+        {
+          "minute": 78,
+          "player": "MARTI HUGUET CAPO",
+          "type": "red_card",
+          "team": "home"
+        },
+        {
+          "minute": 82,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "MARC SINTES PONS",
+          "playerOut": "KENNY DUSTIN BASCUÑANT PASTEN"
+        },
+        {
+          "minute": 85,
+          "player": "MARC MELIA BARBER",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 90,
+          "player": "SERGI MELIA BARBER",
+          "type": "goal",
+          "team": "home",
+          "score": "1-3"
+        }
+      ]
+    }
   }
 }
