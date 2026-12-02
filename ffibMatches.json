@@ -146,6 +146,19 @@
           "team": "home",
           "score": "4-1"
         }
+      ],
+      "starters": [
+        "LLORENÇ OLIVES PETRUS",
+        "OMAR GALLA DIOP",
+        "JOSEPH ANIBAL BARRAGAN CRUZ",
+        "MARC URBINA RUBIO",
+        "HECTOR RIUDAVETS OLMOS",
+        "MARC SINTES PONS",
+        "LUIS DAVID MARTINEZ RUBIA",
+        "RAUL SEGOVIA MUÑOZ",
+        "MARCO CANO PAZ",
+        "MARTI HUGUET CAPO",
+        "SERGI MELIA BARBER"
       ]
     }
   },
@@ -338,6 +351,19 @@
           "team": "away",
           "score": "2-3"
         }
+      ],
+      "starters": [
+        "LLORENÇ OLIVES PETRUS",
+        "OMAR GALLA DIOP",
+        "JOSEPH ANIBAL BARRAGAN CRUZ",
+        "MARC SINTES PONS",
+        "JOAN COLL SOLA",
+        "RAUL SEGOVIA MUÑOZ",
+        "MARCO CANO PAZ",
+        "MARTI HUGUET CAPO",
+        "KENNY DUSTIN BASCUÑANT PASTEN",
+        "SERGI MELIA BARBER",
+        "ABDOUL KARIM SIDIBE"
       ]
     }
   },
@@ -484,6 +510,19 @@
           "playerIn": "MIQUEL BERNADI LLABRES MORAGUES",
           "playerOut": "GERARD GONZALEZ BONNIN"
         }
+      ],
+      "starters": [
+        "LLORENÇ OLIVES PETRUS",
+        "OMAR GALLA DIOP",
+        "RAUL VILLALONGA PRIETO",
+        "MARC URBINA RUBIO",
+        "MARC SINTES PONS",
+        "RAUL SEGOVIA MUÑOZ",
+        "MARCO CANO PAZ",
+        "MARTI HUGUET CAPO",
+        "KENNY DUSTIN BASCUÑANT PASTEN",
+        "IGNACIO PEREZ MARTIN",
+        "SERGI MELIA BARBER"
       ]
     }
   },
@@ -605,6 +644,19 @@
           "type": "yellow_card",
           "team": "home"
         }
+      ],
+      "starters": [
+        "SERGI PONS PONS",
+        "OMAR GALLA DIOP",
+        "MARC MELIA BARBER",
+        "JOSEPH ANIBAL BARRAGAN CRUZ",
+        "HECTOR RIUDAVETS OLMOS",
+        "MACODE SAMB",
+        "RAUL SEGOVIA MUÑOZ",
+        "MARCO CANO PAZ",
+        "MARTI HUGUET CAPO",
+        "ANTONIO JIMENEZ CARBONERO",
+        "ABDOUL KARIM SIDIBE"
       ]
     }
   },
@@ -776,6 +828,19 @@
           "type": "red_card",
           "team": "home"
         }
+      ],
+      "starters": [
+        "LLORENÇ OLIVES PETRUS",
+        "OMAR GALLA DIOP",
+        "LLUC SANS VIDAL",
+        "RAUL VILLALONGA PRIETO",
+        "JOSEPH ANIBAL BARRAGAN CRUZ",
+        "JOAN COLL SOLA",
+        "MARCO CANO PAZ",
+        "MARTI HUGUET CAPO",
+        "IGNACIO PEREZ MARTIN",
+        "ANTONIO JIMENEZ CARBONERO",
+        "ABDOUL KARIM SIDIBE"
       ]
     }
   },
@@ -955,6 +1020,19 @@
           "team": "home",
           "score": "1-3"
         }
+      ],
+      "starters": [
+        "LLORENÇ OLIVES PETRUS",
+        "RAUL VILLALONGA PRIETO",
+        "MARC MELIA BARBER",
+        "JOAN COLL SOLA",
+        "RAUL SEGOVIA MUÑOZ",
+        "MARCO CANO PAZ",
+        "MARTI HUGUET CAPO",
+        "KENNY DUSTIN BASCUÑANT PASTEN",
+        "ANTONIO JIMENEZ CARBONERO",
+        "SERGI MELIA BARBER",
+        "ABDOUL KARIM SIDIBE"
       ]
     }
   },
@@ -968,6 +1046,1107 @@
     "schedule": {
       "date": "2027-02-28",
       "time": null
+    }
+  },
+  "2026-001": {
+    "schedule": {
+      "date": "2026-09-06",
+      "time": "12:00"
+    },
+    "actaId": "764989",
+    "report": {
+      "fixture": {
+        "home": "PE SANT JORDI",
+        "away": "CD MIGJORN",
+        "competition": "tercera"
+      },
+      "actaId": "764989",
+      "score": [
+        1,
+        0
+      ],
+      "events": [
+        {
+          "minute": 33,
+          "player": "JOSEPH ANIBAL BARRAGAN CRUZ",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 46,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "JOAN COLL SOLA",
+          "playerOut": "IGNACIO PEREZ MARTIN"
+        },
+        {
+          "minute": 58,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "RAUL SEGOVIA MUÑOZ",
+          "playerOut": "JOSEPH ANIBAL BARRAGAN CRUZ"
+        },
+        {
+          "minute": 67,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "ANTONIO JIMENEZ CARBONERO",
+          "playerOut": "LUIS DAVID MARTINEZ RUBIA"
+        },
+        {
+          "minute": 69,
+          "player": "RAUL SEGOVIA MUÑOZ",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 71,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "AGUSTIN CARELLA RUSSO",
+          "playerOut": "PAU FERRER ESCANDELL"
+        },
+        {
+          "minute": 71,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "ASIER PANTOJA CALLE",
+          "playerOut": "OSCAR ANDRES GUALDRON MENDOZA"
+        },
+        {
+          "minute": 77,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "AIRAM LOPEZ CAPACETE",
+          "playerOut": "ALESANDRO NICOLAS LUZZI NICOLAS"
+        },
+        {
+          "minute": 81,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "MARC SINTES PONS",
+          "playerOut": "RAUL VILLALONGA PRIETO"
+        },
+        {
+          "minute": 81,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "HECTOR RIUDAVETS OLMOS",
+          "playerOut": "KENNY DUSTIN BASCUÑANT PASTEN"
+        },
+        {
+          "minute": 82,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "ERIK TORRES FRIAS",
+          "playerOut": "SANTIAGO ROSA"
+        },
+        {
+          "minute": 95,
+          "player": "AGUSTIN CARELLA RUSSO",
+          "type": "goal",
+          "team": "home",
+          "score": "1-0"
+        },
+        {
+          "minute": 95,
+          "player": "OSCAR ANDRES GUALDRON MENDOZA",
+          "type": "yellow_card",
+          "team": "home"
+        }
+      ],
+      "starters": [
+        "LLORENÇ OLIVES PETRUS",
+        "RAUL VILLALONGA PRIETO",
+        "MARC MELIA BARBER",
+        "JOSEPH ANIBAL BARRAGAN CRUZ",
+        "LUIS DAVID MARTINEZ RUBIA",
+        "MARCO CANO PAZ",
+        "MARTI HUGUET CAPO",
+        "KENNY DUSTIN BASCUÑANT PASTEN",
+        "IGNACIO PEREZ MARTIN",
+        "SERGI MELIA BARBER",
+        "ABDOUL KARIM SIDIBE"
+      ]
+    }
+  },
+  "2026-003": {
+    "schedule": {
+      "date": "2026-09-19",
+      "time": "17:00"
+    },
+    "actaId": "765006",
+    "report": {
+      "fixture": {
+        "home": "MANACOR",
+        "away": "CD MIGJORN",
+        "competition": "tercera"
+      },
+      "actaId": "765006",
+      "score": [
+        5,
+        1
+      ],
+      "events": [
+        {
+          "minute": 2,
+          "player": "FERNANDO ALBERT SANZ",
+          "type": "goal",
+          "team": "home",
+          "score": "1-0"
+        },
+        {
+          "minute": 7,
+          "player": "LUIS DAVID MARTINEZ RUBIA",
+          "type": "goal",
+          "team": "away",
+          "score": "1-1"
+        },
+        {
+          "minute": 34,
+          "player": "RAUL VILLALONGA PRIETO",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 39,
+          "player": "JOSEP CARDONA SEGUI",
+          "type": "goal",
+          "team": "home",
+          "score": "2-1"
+        },
+        {
+          "minute": 47,
+          "player": "AGUSTIN GIAQUINTO",
+          "type": "goal",
+          "team": "home",
+          "score": "3-1"
+        },
+        {
+          "minute": 49,
+          "player": "RAUL SEGOVIA MUÑOZ",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 58,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "KENNY DUSTIN BASCUÑANT PASTEN",
+          "playerOut": "MARC URBINA RUBIO"
+        },
+        {
+          "minute": 58,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "OMAR GALLA DIOP",
+          "playerOut": "MARC MELIA BARBER"
+        },
+        {
+          "minute": 62,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "ANTONIO FRESNEDA RIGO",
+          "playerOut": "JOAN MARI TORREJON"
+        },
+        {
+          "minute": 62,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "TONI FLORIT TARONGI",
+          "playerOut": "JOSEP CARDONA SEGUI"
+        },
+        {
+          "minute": 62,
+          "player": "JOSEPH ANIBAL BARRAGAN CRUZ",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 64,
+          "player": "JOAN SORELL LLULL",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 73,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "MIGUEL A CAPELLA SALLENS",
+          "playerOut": "JOAN SORELL LLULL"
+        },
+        {
+          "minute": 73,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "ALEX FRANCO SINGEORZAN",
+          "playerOut": "ADRIA MARIN BELTRAN"
+        },
+        {
+          "minute": 73,
+          "player": "RAUL SEGOVIA MUÑOZ",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 76,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "IGNACIO PEREZ MARTIN",
+          "playerOut": "LUIS DAVID MARTINEZ RUBIA"
+        },
+        {
+          "minute": 76,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "MARC SINTES PONS",
+          "playerOut": "JOSEPH ANIBAL BARRAGAN CRUZ"
+        },
+        {
+          "minute": 80,
+          "player": "AGUSTIN GIAQUINTO",
+          "type": "goal",
+          "team": "home",
+          "score": "4-1"
+        },
+        {
+          "minute": 80,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "JUAN CARLOS GARDENAS GUERRERO",
+          "playerOut": "PAU OLIVER MUNTANER"
+        },
+        {
+          "minute": 83,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "ANTONIO JIMENEZ CARBONERO",
+          "playerOut": "JOAN COLL SOLA"
+        },
+        {
+          "minute": 85,
+          "player": "ALEX FRANCO SINGEORZAN",
+          "type": "goal",
+          "team": "home",
+          "score": "5-1"
+        },
+        {
+          "minute": 90,
+          "player": "AGUSTIN GIAQUINTO",
+          "type": "yellow_card",
+          "team": "home"
+        }
+      ],
+      "starters": [
+        "LLORENÇ OLIVES PETRUS",
+        "LLUC SANS VIDAL",
+        "RAUL VILLALONGA PRIETO",
+        "MARC MELIA BARBER",
+        "JOSEPH ANIBAL BARRAGAN CRUZ",
+        "MARC URBINA RUBIO",
+        "LUIS DAVID MARTINEZ RUBIA",
+        "JOAN COLL SOLA",
+        "RAUL SEGOVIA MUÑOZ",
+        "MARCO CANO PAZ",
+        "ABDOUL KARIM SIDIBE"
+      ]
+    }
+  },
+  "2026-004": {
+    "schedule": {
+      "date": "2026-09-27",
+      "time": "17:30"
+    },
+    "actaId": "765015",
+    "report": {
+      "fixture": {
+        "home": "CD MIGJORN",
+        "away": "BINISSALEM",
+        "competition": "tercera"
+      },
+      "actaId": "765015",
+      "score": [
+        1,
+        0
+      ],
+      "events": [
+        {
+          "minute": 13,
+          "player": "MARC MELIA BARBER",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 24,
+          "player": "CARLOS GONZALEZ DEVESA",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 46,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "OMAR GALLA DIOP",
+          "playerOut": "MARC MELIA BARBER"
+        },
+        {
+          "minute": 59,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "LUIS DAVID MARTINEZ RUBIA",
+          "playerOut": "MARC URBINA RUBIO"
+        },
+        {
+          "minute": 64,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "SERGI OLIVER BESTARD",
+          "playerOut": "VICTOR GIBERT GARCIA"
+        },
+        {
+          "minute": 67,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "IGNACIO PEREZ MARTIN",
+          "playerOut": "JOSEPH ANIBAL BARRAGAN CRUZ"
+        },
+        {
+          "minute": 70,
+          "player": "ABDOUL KARIM SIDIBE",
+          "type": "goal",
+          "team": "home",
+          "score": "1-0"
+        },
+        {
+          "minute": 73,
+          "player": "RAUL VILLALONGA PRIETO",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 75,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "ANTONI VALLES CATALA",
+          "playerOut": "JAVIER POU GARCIA"
+        },
+        {
+          "minute": 75,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "JOSE FABREGAT GABARDA",
+          "playerOut": "PAU VILA DROVER"
+        },
+        {
+          "minute": 76,
+          "player": "OMAR GALLA DIOP",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 80,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "HECTOR RIUDAVETS OLMOS",
+          "playerOut": "JOAN COLL SOLA"
+        },
+        {
+          "minute": 80,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "MARC SINTES PONS",
+          "playerOut": "ABDOUL KARIM SIDIBE"
+        },
+        {
+          "minute": 85,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "CHRISTIAN JACKSON FORTEZA",
+          "playerOut": "MANUEL JESUS SANCHEZ RAMIREZ"
+        },
+        {
+          "minute": 85,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "JOSEP BENNASAR PONS",
+          "playerOut": "PERE VIDAL VERGER"
+        },
+        {
+          "minute": 86,
+          "player": "JOSEP BENNASAR PONS",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 94,
+          "player": "ANTONI VALLES CATALA",
+          "type": "yellow_card",
+          "team": "away"
+        }
+      ],
+      "starters": [
+        "LLORENÇ OLIVES PETRUS",
+        "LLUC SANS VIDAL",
+        "RAUL VILLALONGA PRIETO",
+        "MARC MELIA BARBER",
+        "JOSEPH ANIBAL BARRAGAN CRUZ",
+        "MARC URBINA RUBIO",
+        "JOAN COLL SOLA",
+        "MARCO CANO PAZ",
+        "KENNY DUSTIN BASCUÑANT PASTEN",
+        "SERGI MELIA BARBER",
+        "ABDOUL KARIM SIDIBE"
+      ]
+    }
+  },
+  "2026-005": {
+    "schedule": {
+      "date": "2026-10-03",
+      "time": "16:30"
+    },
+    "actaId": "765023",
+    "report": {
+      "fixture": {
+        "home": "PLATGES DE CALVIA",
+        "away": "CD MIGJORN",
+        "competition": "tercera"
+      },
+      "actaId": "765023",
+      "score": [
+        3,
+        1
+      ],
+      "events": [
+        {
+          "minute": 19,
+          "player": "MARTI HUGUET CAPO",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 22,
+          "player": "ADRIAN GARRIDO MARTINEZ",
+          "type": "goal",
+          "team": "home",
+          "score": "1-0"
+        },
+        {
+          "minute": 31,
+          "player": "ADRIAN NICOLAS FLAQUE MCCRAE",
+          "type": "penalty_goal",
+          "team": "home",
+          "score": "2-0"
+        },
+        {
+          "minute": 46,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "OMAR GALLA DIOP",
+          "playerOut": "LLUC SANS VIDAL"
+        },
+        {
+          "minute": 49,
+          "player": "JOSE MANUEL CONTRERAS CAMPAÑA",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 55,
+          "player": "MARCO CANO PAZ",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 55,
+          "player": "GABRIEL MEDINA PIRIS",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 58,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "NICOLÁS ESPINOS GELABERT",
+          "playerOut": "JOSE M FERNANDEZ PEDROSA"
+        },
+        {
+          "minute": 58,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "LUCA ANTONIO NALLI ASTUDILLO",
+          "playerOut": "VICTOR LAZARO TORRES"
+        },
+        {
+          "minute": 62,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "MARC URBINA RUBIO",
+          "playerOut": "JOAN COLL SOLA"
+        },
+        {
+          "minute": 62,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "IGNACIO PEREZ MARTIN",
+          "playerOut": "ANTONIO JIMENEZ CARBONERO"
+        },
+        {
+          "minute": 65,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "JORDAN GLINDMEYER",
+          "playerOut": "DAVID RIERA ROCHO"
+        },
+        {
+          "minute": 65,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "PABLO GARCIA MALLO",
+          "playerOut": "JOAN PERICAS AMENGUAL"
+        },
+        {
+          "minute": 65,
+          "player": "NICOLÁS ESPINOS GELABERT",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 70,
+          "player": "JAVIER HERNANDEZ GONZALEZ",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 70,
+          "player": "JOSEPH ANIBAL BARRAGAN CRUZ",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 72,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "HECTOR RIUDAVETS OLMOS",
+          "playerOut": "MARCO CANO PAZ"
+        },
+        {
+          "minute": 72,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "MARC SINTES PONS",
+          "playerOut": "JOSEPH ANIBAL BARRAGAN CRUZ"
+        },
+        {
+          "minute": 73,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "DAVID OTERO OBRADOR",
+          "playerOut": "JAVIER HERNANDEZ GONZALEZ"
+        },
+        {
+          "minute": 80,
+          "player": "HECTOR RIUDAVETS OLMOS",
+          "type": "red_card",
+          "team": "away"
+        },
+        {
+          "minute": 82,
+          "player": "ABDOUL KARIM SIDIBE",
+          "type": "goal",
+          "team": "away",
+          "score": "2-1"
+        },
+        {
+          "minute": 93,
+          "player": "GABRIEL MEDINA PIRIS",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 94,
+          "player": "ADRIAN GARRIDO MARTINEZ",
+          "type": "goal",
+          "team": "home",
+          "score": "3-1"
+        }
+      ],
+      "starters": [
+        "DUVAN FELIPE LASSO VIAFARA",
+        "LLUC SANS VIDAL",
+        "JOSEPH ANIBAL BARRAGAN CRUZ",
+        "JOAN COLL SOLA",
+        "RAUL SEGOVIA MUÑOZ",
+        "MARCO CANO PAZ",
+        "MARTI HUGUET CAPO",
+        "KENNY DUSTIN BASCUÑANT PASTEN",
+        "ANTONIO JIMENEZ CARBONERO",
+        "SERGI MELIA BARBER",
+        "ABDOUL KARIM SIDIBE"
+      ]
+    }
+  },
+  "2026-007": {
+    "schedule": {
+      "date": "2026-10-17",
+      "time": "16:30"
+    },
+    "actaId": "765041",
+    "report": {
+      "fixture": {
+        "home": "CD MIGJORN",
+        "away": "SINEU",
+        "competition": "tercera"
+      },
+      "actaId": "765041",
+      "score": [
+        0,
+        0
+      ],
+      "events": [
+        {
+          "minute": 25,
+          "player": "JOSEPH ANIBAL BARRAGAN CRUZ",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 30,
+          "player": "FRANCESC BENNASSAR BAUZA",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 31,
+          "player": "SERGI MELIA BARBER",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 51,
+          "player": "MARC MELIA BARBER",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 61,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "JAUME FERRER MARTORELL",
+          "playerOut": "JOAN M COLL TAVAREZ"
+        },
+        {
+          "minute": 61,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "ÍKER SILVA KHARMICH",
+          "playerOut": "JULIA FERRIOL FERRIOL"
+        },
+        {
+          "minute": 66,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "ANTONIO JIMENEZ CARBONERO",
+          "playerOut": "MARC SINTES PONS"
+        },
+        {
+          "minute": 66,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "LLUC SANS VIDAL",
+          "playerOut": "MARC MELIA BARBER"
+        },
+        {
+          "minute": 71,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "JOSEP GILI PAYERAS",
+          "playerOut": "FRANCESC BENNASSAR BAUZA"
+        },
+        {
+          "minute": 73,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "MACODE SAMB",
+          "playerOut": "JOSEPH ANIBAL BARRAGAN CRUZ"
+        },
+        {
+          "minute": 80,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "MATIAS RAMIS FERRIOL",
+          "playerOut": "JOSEP JAUME BONNIN GRIMALT"
+        },
+        {
+          "minute": 80,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "YEISON SALAZAR ZABALA",
+          "playerOut": "JUAN JOSÉ ROMERO OREJUDO"
+        },
+        {
+          "minute": 86,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "LUIS DAVID MARTINEZ RUBIA",
+          "playerOut": "SERGI MELIA BARBER"
+        },
+        {
+          "minute": 86,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "LUIS ENRIQUE JARAMILLO SALAZAR",
+          "playerOut": "JOAN COLL SOLA"
+        },
+        {
+          "minute": 90,
+          "player": "MARC VICTORIAN ESTEVE REINA",
+          "type": "yellow_card",
+          "team": "away"
+        }
+      ],
+      "starters": [
+        "LLORENÇ OLIVES PETRUS",
+        "MARC MELIA BARBER",
+        "JOSEPH ANIBAL BARRAGAN CRUZ",
+        "MARC SINTES PONS",
+        "JOAN COLL SOLA",
+        "RAUL SEGOVIA MUÑOZ",
+        "MARCO CANO PAZ",
+        "MARTI HUGUET CAPO",
+        "KENNY DUSTIN BASCUÑANT PASTEN",
+        "SERGI MELIA BARBER",
+        "ABDOUL KARIM SIDIBE"
+      ]
+    }
+  },
+  "2026-008": {
+    "schedule": {
+      "date": "2026-10-24",
+      "time": "16:00"
+    },
+    "actaId": "765051",
+    "report": {
+      "fixture": {
+        "home": "ANDRATX",
+        "away": "CD MIGJORN",
+        "competition": "tercera"
+      },
+      "actaId": "765051",
+      "score": [
+        4,
+        4
+      ],
+      "events": [
+        {
+          "minute": 13,
+          "player": "ANTONIO JIMENEZ CARBONERO",
+          "type": "goal",
+          "team": "away",
+          "score": "0-1"
+        },
+        {
+          "minute": 17,
+          "player": "ABDOUL KARIM SIDIBE",
+          "type": "goal",
+          "team": "away",
+          "score": "0-2"
+        },
+        {
+          "minute": 30,
+          "player": "RAFAEL GUTIERREZ ROLDAN",
+          "type": "goal",
+          "team": "home",
+          "score": "1-2"
+        },
+        {
+          "minute": 36,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "DAVID MORALES PEREZ",
+          "playerOut": "ISAAC SANCHEZ RAMIREZ"
+        },
+        {
+          "minute": 37,
+          "player": "ANTONIO JIMENEZ CARBONERO",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 48,
+          "player": "ABDOUL KARIM SIDIBE",
+          "type": "goal",
+          "team": "away",
+          "score": "1-3"
+        },
+        {
+          "minute": 58,
+          "player": "ABDOUL KARIM SIDIBE",
+          "type": "goal",
+          "team": "away",
+          "score": "1-4"
+        },
+        {
+          "minute": 60,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "LUIS ENRIQUE JARAMILLO SALAZAR",
+          "playerOut": "LUIS DAVID MARTINEZ RUBIA"
+        },
+        {
+          "minute": 60,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "KENNY DUSTIN BASCUÑANT PASTEN",
+          "playerOut": "ANTONIO JIMENEZ CARBONERO"
+        },
+        {
+          "minute": 62,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "JOSE GEOVANNY MOSQUERA MERLIN",
+          "playerOut": "JOEL VERGARA GUTIERREZ"
+        },
+        {
+          "minute": 62,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "ALEJANDRO ROCCA MARTINEZ",
+          "playerOut": "JAMAL YUSIF"
+        },
+        {
+          "minute": 67,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "SAMUEL LOUNADI MUNAR",
+          "playerOut": "ALEJANDRO SANCHEZ RAMIREZ"
+        },
+        {
+          "minute": 67,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "ALEJANDRO FELIU ZAIA",
+          "playerOut": "JOEL PANEQUE PÉREZ"
+        },
+        {
+          "minute": 69,
+          "player": "GUILLERMO PALMER PACHECO",
+          "type": "goal",
+          "team": "home",
+          "score": "2-4"
+        },
+        {
+          "minute": 70,
+          "player": "ALEJANDRO ROCCA MARTINEZ",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 70,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "MARC SINTES PONS",
+          "playerOut": "ABDOUL KARIM SIDIBE"
+        },
+        {
+          "minute": 81,
+          "player": "ALEJANDRO FELIU ZAIA",
+          "type": "goal",
+          "team": "home",
+          "score": "3-4"
+        },
+        {
+          "minute": 87,
+          "player": "DAVID MORALES PEREZ",
+          "type": "goal",
+          "team": "home",
+          "score": "4-4"
+        },
+        {
+          "minute": 88,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "JOSEPH ANIBAL BARRAGAN CRUZ",
+          "playerOut": "IGNACIO PEREZ MARTIN"
+        },
+        {
+          "minute": 88,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "MARC MELIA BARBER",
+          "playerOut": "LLUC SANS VIDAL"
+        },
+        {
+          "minute": 89,
+          "player": "RAUL SEGOVIA MUÑOZ",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 90,
+          "player": "MARCO CANO PAZ",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 91,
+          "player": "RAFAEL GUTIERREZ ROLDAN",
+          "type": "yellow_card",
+          "team": "home"
+        }
+      ],
+      "starters": [
+        "LLORENÇ OLIVES PETRUS",
+        "OMAR GALLA DIOP",
+        "LLUC SANS VIDAL",
+        "HECTOR RIUDAVETS OLMOS",
+        "LUIS DAVID MARTINEZ RUBIA",
+        "RAUL SEGOVIA MUÑOZ",
+        "MARCO CANO PAZ",
+        "MARTI HUGUET CAPO",
+        "IGNACIO PEREZ MARTIN",
+        "ANTONIO JIMENEZ CARBONERO",
+        "ABDOUL KARIM SIDIBE"
+      ]
+    }
+  },
+  "2026-009": {
+    "schedule": {
+      "date": "2026-11-01",
+      "time": "14:00"
+    },
+    "actaId": "765060",
+    "report": {
+      "fixture": {
+        "home": "CD MIGJORN",
+        "away": "FORMENTERA",
+        "competition": "tercera"
+      },
+      "actaId": "765060",
+      "score": [
+        0,
+        2
+      ],
+      "events": [
+        {
+          "minute": 18,
+          "player": "FERNANDO NAHUEL LOSADA ULZER",
+          "type": "goal",
+          "team": "away",
+          "score": "0-1"
+        },
+        {
+          "minute": 28,
+          "player": "RAUL VILLALONGA PRIETO",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 36,
+          "player": "RAUL SEGOVIA MUÑOZ",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 45,
+          "player": "IGNACIO PEREZ MARTIN",
+          "type": "own_goal",
+          "team": "home",
+          "score": "0-2"
+        },
+        {
+          "minute": 45,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "OMAR GALLA DIOP",
+          "playerOut": "HECTOR RIUDAVETS OLMOS"
+        },
+        {
+          "minute": 45,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "MACODE SAMB",
+          "playerOut": "RAUL SEGOVIA MUÑOZ"
+        },
+        {
+          "minute": 60,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "KENNY DUSTIN BASCUÑANT PASTEN",
+          "playerOut": "LUIS DAVID MARTINEZ RUBIA"
+        },
+        {
+          "minute": 68,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "MARC SINTES PONS",
+          "playerOut": "ANTONIO JIMENEZ CARBONERO"
+        },
+        {
+          "minute": 70,
+          "player": "KENNY DUSTIN BASCUÑANT PASTEN",
+          "type": "red_card",
+          "team": "home"
+        },
+        {
+          "minute": 72,
+          "player": "MARTI HUGUET CAPO",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 77,
+          "player": "PEDRO JESUS MARTINEZ MONTALBAN",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 82,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "LUIS ENRIQUE JARAMILLO SALAZAR",
+          "playerOut": "IGNACIO PEREZ MARTIN"
+        },
+        {
+          "minute": 83,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "LEANDRO GASTON VERA BOTTA",
+          "playerOut": "ALBERTO GORRIZ SEMPER"
+        },
+        {
+          "minute": 83,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "YOUSSOUF BAMBA",
+          "playerOut": "JOSE FILGUEIRA PAZOS"
+        },
+        {
+          "minute": 89,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "ZAKARIA JRAMNA EL MAHDOUD",
+          "playerOut": "PEDRO JESUS MARTINEZ MONTALBAN"
+        }
+      ],
+      "starters": [
+        "LLORENÇ OLIVES PETRUS",
+        "LLUC SANS VIDAL",
+        "RAUL VILLALONGA PRIETO",
+        "HECTOR RIUDAVETS OLMOS",
+        "LUIS DAVID MARTINEZ RUBIA",
+        "RAUL SEGOVIA MUÑOZ",
+        "MARCO CANO PAZ",
+        "MARTI HUGUET CAPO",
+        "IGNACIO PEREZ MARTIN",
+        "ANTONIO JIMENEZ CARBONERO",
+        "ABDOUL KARIM SIDIBE"
+      ]
+    }
+  },
+  "2026-030": {
+    "schedule": {
+      "date": "2027-04-10",
+      "time": "16:30"
     }
   }
 }
