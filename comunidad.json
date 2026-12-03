@@ -1,16 +1,9 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "counts": {
-    "Instagram": 2900,
+    "Instagram": 2908,
     "Facebook": 1531,
     "X": 104,
     "YouTube": 54
-  },
-  "checkedOn": "2026-11-30",
-  "verifiedOn": {
-    "Instagram": "2026-11-24",
-    "Facebook": "2026-11-30",
-    "X": "2026-11-24",
-    "YouTube": "2026-11-30"
   }
 }
