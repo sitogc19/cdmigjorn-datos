@@ -670,6 +670,157 @@
     "schedule": {
       "date": "2026-12-05",
       "time": "17:00"
+    },
+    "actaId": "765108",
+    "report": {
+      "fixture": {
+        "home": "ALCUDIA",
+        "away": "CD MIGJORN",
+        "competition": "tercera"
+      },
+      "actaId": "765108",
+      "score": [
+        5,
+        0
+      ],
+      "events": [
+        {
+          "minute": 13,
+          "player": "MIQUEL RIPOLL GUAYTA",
+          "type": "goal",
+          "team": "home",
+          "score": "1-0"
+        },
+        {
+          "minute": 31,
+          "player": "JOHN MICHAEL HERRERA HERRERA",
+          "type": "goal",
+          "team": "home",
+          "score": "2-0"
+        },
+        {
+          "minute": 37,
+          "player": "MIQUEL RIPOLL GUAYTA",
+          "type": "goal",
+          "team": "home",
+          "score": "3-0"
+        },
+        {
+          "minute": 43,
+          "player": "MIQUEL RIPOLL GUAYTA",
+          "type": "goal",
+          "team": "home",
+          "score": "4-0"
+        },
+        {
+          "minute": 46,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "IVAN HUERTA REAL",
+          "playerOut": "JAUME ESTRANY MASSANET"
+        },
+        {
+          "minute": 46,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "DANIEL PEREZ CUADRADO",
+          "playerOut": "JOHN MICHAEL HERRERA HERRERA"
+        },
+        {
+          "minute": 46,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "JOSEPH ANIBAL BARRAGAN CRUZ",
+          "playerOut": "HECTOR RIUDAVETS OLMOS"
+        },
+        {
+          "minute": 46,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "LUIS DAVID MARTINEZ RUBIA",
+          "playerOut": "MARC SINTES PONS"
+        },
+        {
+          "minute": 52,
+          "player": "MIGUEL ANGEL FIGUEROLA ROIG",
+          "type": "red_card",
+          "team": "home"
+        },
+        {
+          "minute": 54,
+          "player": "RAUL SEGOVIA MUÑOZ",
+          "type": "yellow_card",
+          "team": "away"
+        },
+        {
+          "minute": 58,
+          "player": "IVAN HUERTA REAL",
+          "type": "yellow_card",
+          "team": "home"
+        },
+        {
+          "minute": 61,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "LUIS ENRIQUE JARAMILLO SALAZAR",
+          "playerOut": "OMAR GALLA DIOP"
+        },
+        {
+          "minute": 63,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "FELIPE ARANA PERIC",
+          "playerOut": "MIQUEL RIPOLL GUAYTA"
+        },
+        {
+          "minute": 63,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "MIQUEL QUETGLAS RIERA",
+          "playerOut": "FRANCO S CRISPI GEIJO"
+        },
+        {
+          "minute": 70,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "ANTONIO JIMENEZ CARBONERO",
+          "playerOut": "IGNACIO PEREZ MARTIN"
+        },
+        {
+          "minute": 77,
+          "team": "home",
+          "type": "substitution",
+          "playerIn": "ISAAC VANEGAS SERNA",
+          "playerOut": "DAVID TURMO JODAR"
+        },
+        {
+          "minute": 77,
+          "team": "away",
+          "type": "substitution",
+          "playerIn": "MARC URBINA RUBIO",
+          "playerOut": "JOAN COLL SOLA"
+        },
+        {
+          "minute": 90,
+          "player": "DANIEL PEREZ CUADRADO",
+          "type": "goal",
+          "team": "home",
+          "score": "5-0"
+        }
+      ],
+      "starters": [
+        "DUVAN FELIPE LASSO VIAFARA",
+        "OMAR GALLA DIOP",
+        "HECTOR RIUDAVETS OLMOS",
+        "MARC SINTES PONS",
+        "JOAN COLL SOLA",
+        "RAUL SEGOVIA MUÑOZ",
+        "MARTI HUGUET CAPO",
+        "KENNY DUSTIN BASCUÑANT PASTEN",
+        "IGNACIO PEREZ MARTIN",
+        "SERGI MELIA BARBER",
+        "ABDOUL KARIM SIDIBE"
+      ]
     }
   },
   "2026-026": {
